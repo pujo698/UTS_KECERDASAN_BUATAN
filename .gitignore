@@ -1,0 +1,14 @@
+# Log dan Cache Files
+*.log
+*.ini
+*.tmp
+
+# IDE Files 
+.vscode/
+.idea/
+
+# File XAMPP/Laragon S
+.DS_Store
+
+# File Upload/Asset
+/uploads
