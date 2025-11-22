@@ -9,10 +9,10 @@
 
 ---
 
-## 📝 Implementasi Soal
+## Implementasi Soal
 
 1.  **Blind Search:** BFS dan DFS (di `1_blind_search.php`)
-2.  **Heuristic Search:** A\* Star (di `2_heuristic_search.php`)
+2.  **Heuristic Search:** A* (di `2_heuristic_search.php`)
 3.  **Fuzzy Logic System:** Perhitungan Tip (di `3_fuzzy_logic.php`)
 
 ##  Cara Menjalankan
